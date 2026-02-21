@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+}
+
+.Container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: "header" "content" "footer";
+    height: 100vh;
+    gap: 10px;
+}
+
+.item {
+    background-color: rgb(202, 202, 202);
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header {
+    grid-area: header;
+}
+
+.content {
+    grid-area: content;
+}
+
+.footer {
+    grid-area: footer;
+}
